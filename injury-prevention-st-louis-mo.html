@@ -21,7 +21,7 @@
   --navy:#004251; --navy-dark:#002A35; --navy-mid:#005A6E;
   --orange:#DA000B; --orange-light:#E83040; --orange-pale:#FDEAEB;
   --white:#FFFFFF; --off-white:#F7F8FA;
-  --gray-100:#EEF0F3; --gray-300:#C8CDD5; --gray-500:#7A8494; --gray-700:#3D4554;
+  --gray-100:#EEF0F3; --gray-300:#C8CDD5; --gray-500:#636D7D; --gray-700:#3D4554;
   --text:#1A2030; --text-muted:#5A6478;
   --radius-sm:6px; --radius:12px; --radius-lg:20px;
   --font:'Inter',system-ui,-apple-system,sans-serif;
@@ -115,12 +115,12 @@ nav{position:sticky;top:0;z-index:100;background:var(--white);border-bottom:1px 
 .related-card h4{font-size:.92rem;font-weight:600;color:var(--navy);line-height:1.4;}
 
 /* FOOTER */
-footer{background:var(--navy-dark);color:rgba(255,255,255,.7);padding:3rem 2rem 2rem;margin-top:2rem;}
+footer{background:var(--navy-dark);color:rgba(255,255,255,.75);padding:3rem 2rem 2rem;margin-top:2rem;}
 .footer-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;padding-bottom:2.5rem;border-bottom:1px solid rgba(255,255,255,.1);margin-bottom:2rem;}
 .footer-brand p{font-size:.88rem;line-height:1.65;max-width:260px;margin-top:.75rem;}
-.footer-col h4{font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.5);margin-bottom:1rem;}
+.footer-col h2{font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.75);margin-bottom:1rem;}
 .footer-col ul{list-style:none;display:flex;flex-direction:column;gap:.6rem;}
-.footer-col a{font-size:.88rem;color:rgba(255,255,255,.65);transition:color .2s;}
+.footer-col a{font-size:.88rem;color:rgba(255,255,255,.75);transition:color .2s;}
 .footer-col a:hover{color:var(--white);}
 .footer-bottom{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;font-size:.82rem;flex-wrap:wrap;gap:.5rem;}
 
@@ -130,7 +130,7 @@ footer{background:var(--navy-dark);color:rgba(255,255,255,.7);padding:3rem 2rem 
 .popup-box{background:var(--white);border-radius:var(--radius-lg);width:100%;max-width:780px;max-height:90vh;overflow-y:auto;position:relative;box-shadow:0 24px 80px rgba(0,0,0,.4);}
 .popup-header{background:var(--navy);padding:1.25rem 1.75rem;border-radius:var(--radius-lg) var(--radius-lg) 0 0;display:flex;align-items:center;justify-content:space-between;}
 .popup-header h3{font-family:var(--font-display);font-size:1.1rem;color:var(--white);font-weight:700;}
-.popup-header p{font-size:.8rem;color:rgba(255,255,255,.65);margin-top:.2rem;}
+.popup-header p{font-size:.8rem;color:rgba(255,255,255,.75);margin-top:.2rem;}
 .popup-close{background:rgba(255,255,255,.1);border:none;color:var(--white);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1.1rem;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
 .popup-close:hover{background:rgba(255,255,255,.2);}
 .popup-body{padding:0;min-height:600px;}
@@ -155,15 +155,15 @@ footer{background:var(--navy-dark);color:rgba(255,255,255,.7);padding:3rem 2rem 
 .article-sidebar{display:flex;flex-direction:column;gap:1.5rem;}
 .sidebar-card{background:var(--off-white);border-radius:var(--radius);padding:1.5rem;border:1px solid var(--gray-100);}
 .sidebar-card.dark{background:var(--navy);color:var(--white);}
-.sidebar-card h4{font-family:var(--font-display);font-size:1rem;color:var(--navy);margin-bottom:1rem;font-weight:700;}
-.sidebar-card.dark h4{color:var(--white);}
+.sidebar-card h3{font-family:var(--font-display);font-size:1rem;color:var(--navy);margin-bottom:1rem;font-weight:700;}
+.sidebar-card.dark h3{color:var(--white);}
 .sidebar-stat{margin-bottom:1rem;padding-bottom:1rem;border-bottom:1px solid var(--gray-100);}
 .sidebar-card.dark .sidebar-stat{border-bottom-color:rgba(255,255,255,.1);}
 .sidebar-stat:last-child{margin-bottom:0;padding-bottom:0;border-bottom:none;}
 .sidebar-stat .big{font-family:var(--font-display);font-size:2rem;font-weight:700;color:var(--orange);line-height:1;}
 .sidebar-card.dark .sidebar-stat .big{color:#00CFDD;}
 .sidebar-stat .label{font-size:.8rem;color:var(--text-muted);margin-top:.25rem;line-height:1.4;}
-.sidebar-card.dark .sidebar-stat .label{color:rgba(255,255,255,.6);}
+.sidebar-card.dark .sidebar-stat .label{color:rgba(255,255,255,.75);}
 .sidebar-cta-btn{display:block;background:var(--orange);color:var(--white);text-align:center;padding:.75rem 1rem;border-radius:var(--radius-sm);font-weight:600;font-size:.9rem;margin-top:.5rem;transition:background .2s;}
 .sidebar-cta-btn:hover{background:var(--orange-light);}
 
@@ -180,7 +180,7 @@ footer{background:var(--navy-dark);color:rgba(255,255,255,.7);padding:3rem 2rem 
 .opening-stat-hero{background:var(--navy);border-radius:var(--radius-lg);padding:3rem;text-align:center;margin-bottom:3rem;color:var(--white);}
 .opening-stat-hero .giant-num{font-family:var(--font-display);font-size:clamp(4rem,10vw,7rem);font-weight:700;color:#00CFDD;line-height:1;}
 .opening-stat-hero .giant-label{font-size:1.1rem;color:rgba(255,255,255,.75);margin-top:.5rem;max-width:500px;margin-left:auto;margin-right:auto;}
-.opening-stat-hero .giant-source{font-size:.75rem;color:rgba(255,255,255,.35);margin-top:.75rem;}
+.opening-stat-hero .giant-source{font-size:.75rem;color:rgba(255,255,255,.75);margin-top:.75rem;}
 
 /* ── PROCESS STEPS (numbered flow) ───────────────── */
 .process-flow{display:flex;flex-direction:column;gap:0;margin:2.5rem 0;}
@@ -207,7 +207,7 @@ footer{background:var(--navy-dark);color:rgba(255,255,255,.7);padding:3rem 2rem 
 .survival-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:.75rem;margin:2rem 0;}
 .survival-cell{background:var(--navy);border-radius:var(--radius-sm);padding:1.25rem .75rem;text-align:center;color:var(--white);position:relative;}
 .survival-cell .minute{font-family:var(--font-display);font-size:1.5rem;font-weight:700;color:#00CFDD;line-height:1;}
-.survival-cell .odds{font-size:.72rem;color:rgba(255,255,255,.65);margin-top:.3rem;line-height:1.4;}
+.survival-cell .odds{font-size:.72rem;color:rgba(255,255,255,.75);margin-top:.3rem;line-height:1.4;}
 .survival-cell.danger .minute{color:#FF6B6B;}
 .survival-cell.critical{background:rgba(218,0,11,.15);border:1px solid rgba(218,0,11,.3);}
 
@@ -428,20 +428,20 @@ footer{background:var(--navy-dark);color:rgba(255,255,255,.7);padding:3rem 2rem 
 
   <aside class="article-sidebar">
     <div class="sidebar-card dark">
-      <h4>Serving St. Louis, MO</h4>
+      <h3>Serving St. Louis, MO</h3>
       <div class="sidebar-stat"><div class="big">20</div><div class="label">states with active specialist coverage including Missouri</div></div>
       <div class="sidebar-stat"><div class="big">50%</div><div class="label">average Year 1 injury reduction</div></div>
       <div class="sidebar-stat"><div class="big">$4.41</div><div class="label">returned per $1 invested in prevention</div></div>
     </div>
 
     <div class="sidebar-card">
-      <h4>Talk to us about your St. Louis operation</h4>
+      <h3>Talk to us about your St. Louis operation</h3>
       <p style="font-size:.85rem;color:var(--text-muted);margin-bottom:1rem;line-height:1.6;">30 minutes. We look at your injury data and show you what a prevention program would realistically return for your facility.</p>
       <a href="#" onclick="openPopup();return false;" class="sidebar-cta-btn">Schedule a Call</a>
     </div>
 
     <div class="sidebar-card">
-      <h4>Our services</h4>
+      <h3>Our services</h3>
       <ul style="list-style:none;display:flex;flex-direction:column;gap:.6rem;">
         <li><a href="early-intervention.html" style="font-size:.88rem;color:var(--orange);font-weight:500;">Onsite Early Intervention</a></li>
         <li><a href="ergonomic-assessment.html" style="font-size:.88rem;color:var(--orange);font-weight:500;">Ergonomic Assessment</a></li>
@@ -490,7 +490,7 @@ footer{background:var(--navy-dark);color:rgba(255,255,255,.7);padding:3rem 2rem 
       <p style="margin-top:1rem;font-size:.82rem;">info@accelerate-pt.com</p>
     </div>
     <div class="footer-col">
-      <h4>Services</h4>
+      <h2>Services</h2>
       <ul>
         <li><a href="early-intervention.html">Early Intervention</a></li>
         <li><a href="ergonomic-assessment.html">Ergonomic Assessment</a></li>
@@ -501,7 +501,7 @@ footer{background:var(--navy-dark);color:rgba(255,255,255,.7);padding:3rem 2rem 
       </ul>
     </div>
     <div class="footer-col">
-      <h4>Resources</h4>
+      <h2>Resources</h2>
       <ul>
         <li><a href="blog-emod-calculation.html">E-Mod Calculation Guide</a></li>
         <li><a href="blog-ergonomic-fatigue-turnover.html">Fatigue &amp; Turnover</a></li>
@@ -509,7 +509,7 @@ footer{background:var(--navy-dark);color:rgba(255,255,255,.7);padding:3rem 2rem 
       </ul>
     </div>
     <div class="footer-col">
-      <h4>Company</h4>
+      <h2>Company</h2>
       <ul>
         <li><a href="index.html#results">Results</a></li>
         <li><a href="#" onclick="openPopup();return false;">Schedule a Call</a></li>
@@ -523,17 +523,17 @@ footer{background:var(--navy-dark);color:rgba(255,255,255,.7);padding:3rem 2rem 
   </div>
 </footer>
 
-<div class="popup-overlay" id="booking-popup" onclick="closePopup(event)">
+<div class="popup-overlay" id="booking-popup" role="dialog" aria-modal="true" aria-labelledby="booking-popup-title">
   <div class="popup-box">
     <div class="popup-header">
       <div>
-        <h3>Schedule Your Workforce Assessment Call</h3>
+        <h3 id="booking-popup-title">Schedule Your Workforce Assessment Call</h3>
         <p>30 minutes &middot; No obligation &middot; Pick a time that works for you</p>
       </div>
-      <button class="popup-close" onclick="document.getElementById('booking-popup').classList.remove('active')" aria-label="Close">&#10005;</button>
+      <button class="popup-close" type="button" aria-label="Close booking window">&#10005;</button>
     </div>
     <div class="popup-body">
-      <iframe src="https://api.leadconnectorhq.com/widget/booking/a84pBUlVlKyMKjQHp7hi" scrolling="no" id="a84pBUlVlKyMKjQHp7hi_1782821579368"></iframe>
+      <iframe src="https://api.leadconnectorhq.com/widget/booking/a84pBUlVlKyMKjQHp7hi" title="Book a workforce assessment call" scrolling="no" id="a84pBUlVlKyMKjQHp7hi_1782821579368"></iframe>
     </div>
   </div>
 </div>
@@ -557,5 +557,17 @@ document.querySelectorAll('.faq-question').forEach(function(btn){
 
 <!-- GoHighLevel chat widget -->
 <script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6abbdb14d198c6502bfc621d" data-source="WEB_USER"></script>
+<script>
+(function(){
+  var ov=document.getElementById('booking-popup'); if(!ov) return;
+  var lastFocus=null;
+  function shut(){ ov.classList.remove('active'); document.body.style.overflow=''; if(lastFocus&&lastFocus.focus) lastFocus.focus(); }
+  ov.addEventListener('click',function(e){ if(e.target===ov) shut(); });
+  var btn=ov.querySelector('.popup-close'); if(btn) btn.addEventListener('click',shut);
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&ov.classList.contains('active')) shut(); });
+  var _open=window.openPopup;
+  window.openPopup=function(){ lastFocus=document.activeElement; if(_open) _open.apply(this,arguments); else { ov.classList.add('active'); document.body.style.overflow='hidden'; } setTimeout(function(){ if(btn) btn.focus(); },50); };
+})();
+</script>
 </body>
 </html>
