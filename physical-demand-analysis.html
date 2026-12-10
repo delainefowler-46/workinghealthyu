@@ -149,6 +149,7 @@ footer{background:var(--navy-dark);color:rgba(255,255,255,.75);padding:3rem 2rem
   .footer-inner{grid-template-columns:1fr 1fr;gap:2rem;}
   .article-hero, .article-body{padding-left:1.25rem;padding-right:1.25rem;}
 }
+.skip-link{position:absolute;left:-9999px;top:0;z-index:10000;background:#004251;color:#fff;padding:.75rem 1.25rem;font-weight:600;border-radius:0 0 6px 0;text-decoration:none;}.skip-link:focus{left:0;}
 </style>
 </head>
 <style>
@@ -262,6 +263,7 @@ footer{background:var(--navy-dark);color:rgba(255,255,255,.75);padding:3rem 2rem
 </style>
 
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <nav role="navigation" aria-label="Main navigation">
   <div class="nav-inner">
     <a href="index.html" class="nav-logo"><img src="logo-v2.png" alt="Accelerate Therapy &amp; Performance" style="height:42px;width:auto;display:block;"></a>
@@ -280,6 +282,7 @@ footer{background:var(--navy-dark);color:rgba(255,255,255,.75);padding:3rem 2rem
     </button>
   </div>
 </nav>
+<main id="main-content">
 
 <div class="breadcrumb"><a href="index.html">Home</a> / <a href="index.html#services">Services</a> / Physical Demand Analysis</div>
 
@@ -419,6 +422,8 @@ footer{background:var(--navy-dark);color:rgba(255,255,255,.75);padding:3rem 2rem
     <a href="ergonomic-assessment.html" class="related-card"><span class="tag">Service</span><h4>Ergonomic Assessment</h4></a>
   </div>
 </div>
+</main>
+
 <footer>
   <div class="footer-inner">
     <div class="footer-brand">

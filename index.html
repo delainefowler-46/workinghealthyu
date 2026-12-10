@@ -356,9 +356,11 @@ footer{background:var(--navy-dark);color:rgba(255,255,255,.75);padding:3rem 2rem
   @media(max-width:768px){
     .video-split-grid{grid-template-columns:1fr !important;}
   }
+.skip-link{position:absolute;left:-9999px;top:0;z-index:10000;background:#004251;color:#fff;padding:.75rem 1.25rem;font-weight:600;border-radius:0 0 6px 0;text-decoration:none;}.skip-link:focus{left:0;}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
 <nav role="navigation" aria-label="Main navigation">
   <div class="nav-inner">
@@ -378,6 +380,7 @@ footer{background:var(--navy-dark);color:rgba(255,255,255,.75);padding:3rem 2rem
     </button>
   </div>
 </nav>
+<main id="main-content">
 
 <section class="hero" aria-label="Hero">
   <video class="hero-video-bg" autoplay muted loop playsinline preload="auto" aria-hidden="true">
@@ -796,6 +799,8 @@ footer{background:var(--navy-dark);color:rgba(255,255,255,.75);padding:3rem 2rem
     <div class="cta-trust">No sales pressure. Just a straightforward conversation about your workforce.</div>
   </div>
 </section>
+
+</main>
 
 <footer>
   <div class="footer-inner">

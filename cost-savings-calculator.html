@@ -390,10 +390,12 @@ body {
   .footer-inner{grid-template-columns:1fr 1fr;gap:2rem;}
   .calc-cta-inner{padding:2.5rem 1.75rem;}
 }
+.skip-link{position:absolute;left:-9999px;top:0;z-index:10000;background:#004251;color:#fff;padding:.75rem 1.25rem;font-weight:600;border-radius:0 0 6px 0;text-decoration:none;}.skip-link:focus{left:0;}
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
 <!-- NAV -->
 <nav role="navigation" aria-label="Main navigation">
@@ -414,6 +416,7 @@ body {
     </button>
   </div>
 </nav>
+<main id="main-content">
 
 <div class="breadcrumb"><a href="index.html">Home</a> / Cost Savings Calculator</div>
 
@@ -665,6 +668,8 @@ body {
 </section>
 
 <!-- FOOTER -->
+</main>
+
 <footer>
   <div class="footer-inner">
     <div class="footer-brand">

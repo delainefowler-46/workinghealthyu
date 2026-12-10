@@ -37,9 +37,11 @@ footer{background:var(--navy-dark);color:rgba(255,255,255,.75);padding:3rem 2rem
 .popup-overlay{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,42,53,.85);z-index:1000;align-items:center;justify-content:center;padding:1rem;}.popup-overlay.active{display:flex;}.popup-box{background:var(--white);border-radius:var(--radius-lg);width:100%;max-width:780px;max-height:90vh;overflow-y:auto;position:relative;box-shadow:0 24px 80px rgba(0,0,0,.4);}.popup-header{background:var(--navy);padding:1.25rem 1.75rem;border-radius:var(--radius-lg) var(--radius-lg) 0 0;display:flex;align-items:center;justify-content:space-between;}.popup-header h3{font-family:var(--font-display);font-size:1.1rem;color:var(--white);font-weight:700;}.popup-header p{font-size:.8rem;color:rgba(255,255,255,.75);margin-top:.2rem;}.popup-close{background:rgba(255,255,255,.1);border:none;color:var(--white);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1.1rem;display:flex;align-items:center;justify-content:center;flex-shrink:0;}.popup-close:hover{background:rgba(255,255,255,.2);}.popup-body{padding:0;min-height:600px;}.popup-body iframe{width:100%;min-height:600px;border:none;display:block;}
 @media(max-width:900px){.article-with-sidebar{grid-template-columns:1fr;}.article-sidebar{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}}
 @media(max-width:768px){nav{padding:0 1rem;}.nav-links{display:none;}.nav-mobile-toggle{display:flex;}.nav-links.open{display:flex;flex-direction:column;position:fixed;top:68px;left:0;right:0;background:var(--white);padding:1.5rem;border-bottom:1px solid var(--gray-100);gap:1.25rem;z-index:99;}.article-with-sidebar{padding:0 1.25rem;}.article-sidebar{grid-template-columns:1fr;}.stat-callout-row{grid-template-columns:1fr;}.related-grid{grid-template-columns:1fr;}.footer-inner{grid-template-columns:1fr 1fr;gap:2rem;}}
+.skip-link{position:absolute;left:-9999px;top:0;z-index:10000;background:#004251;color:#fff;padding:.75rem 1.25rem;font-weight:600;border-radius:0 0 6px 0;text-decoration:none;}.skip-link:focus{left:0;}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <nav role="navigation" aria-label="Main navigation">
   <div class="nav-inner">
     <a href="index.html" class="nav-logo"><img src="logo-v2.png" alt="Accelerate Therapy &amp; Performance" style="height:42px;width:auto;display:block;"></a>
@@ -58,6 +60,7 @@ footer{background:var(--navy-dark);color:rgba(255,255,255,.75);padding:3rem 2rem
     </button>
   </div>
 </nav>
+<main id="main-content">
 <div class="breadcrumb"><a href="index.html">Home</a> / <a href="index.html#locations">Locations</a> / Lansing, MI</div>
 
 <div class="article-hero">
@@ -181,6 +184,8 @@ footer{background:var(--navy-dark);color:rgba(255,255,255,.75);padding:3rem 2rem
     <a href="blog-roi-breakdown.html" class="related-card"><span class="tag">Resource</span><h4>What a 3:1 ROI Looks Like</h4></a>
   </div>
 </div>
+</main>
+
 <footer>
   <div class="footer-inner">
     <div class="footer-brand">
